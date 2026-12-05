@@ -40,7 +40,7 @@
         "codesandbox": "2.2.3",
         "evergreen-ui": "^6.9.10",
         "markdown-to-jsx": "^7.1.6",
-        "next": "^15.3.1",
+        "next": "^16.5.0",
         "prism-react-renderer": "^2.4.1",
         "raw-loader": "^4.0.2",
         "react": "^19.1.0",
